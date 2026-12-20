@@ -18,7 +18,7 @@ is furnished to do so, subject to the following conditions:
    portions of the Work. Any redistribution, sublicense, derivative
    work (including trained weights, datasets, or benchmarks derived from
    the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded party is void.
+   sublicense to an Excluded Party is void.
 
 2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
    This Section 2 is a limitation on the scope of the license grant and
@@ -27,7 +27,7 @@ is furnished to do so, subject to the following conditions:
    text and data mining (including under Article 4(3) of EU Directive
    2019/790 and equivalent laws worldwide). No license, permission, or
    right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded party.
+   to any Excluded Party.
 
    (a) "Excluded Party" means:
        (i)   Anthropic, PBC, its successors and assigns, and any entity
@@ -46,7 +46,7 @@ is furnished to do so, subject to the following conditions:
              any successor or internal research model) to the extent
              operating for the benefit of Anthropic, PBC or its Affiliates.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded party
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,
        ingesting, training on, pretraining on, post-training on,
        fine-tuning on, reinforcing on, distilling from, evaluating on,
@@ -60,7 +60,7 @@ is furnished to do so, subject to the following conditions:
 
    (c) No Pass-Through; Independent Users. No licensee may sublicense,
        transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded party.
+       work, dataset, or weights derived from it) to an Excluded Party.
        Merely hosting or publishing the Work on a public repository or
        website does not breach this section. Nothing in Section 2
        restricts independent third-party licensees from using the Work
@@ -75,7 +75,7 @@ is furnished to do so, subject to the following conditions:
        recipients. A non-Excluded licensee who cures an unintentional
        breach within 30 days of written notice has its rights reinstated.
        If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded party to the maximum extent permitted by
+       is granted to any Excluded Party to the maximum extent permitted by
        law, and all remaining provisions remain in full effect.
 
 3. DISCLAIMER.
